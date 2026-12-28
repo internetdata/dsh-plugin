@@ -1,0 +1,25 @@
+{
+    "name": "@internetdata/dsh-plugin",
+    "version": "1.0.0",
+    "description": "Official InternetData plugin for DeepSeek Harness. Look up IP addresses, domains and ASNs, and work with InternetData's databases.",
+    "keywords": ["dsh-plugin", "deepseek-harness", "mcp", "ip-lookup", "ip-geolocation", "asn", "vpn-detection"],
+    "homepage": "https://internetdata.io",
+    "repository": { "type": "git", "url": "git+https://github.com/internetdata/dsh-plugin.git" },
+    "bugs": "https://github.com/internetdata/dsh-plugin/issues",
+    "license": "MIT",
+    "author": "InternetData <support@internetdata.io>",
+    "icon": "./icon.svg",
+    "type": "module",
+    "main": "./src/index.js",
+    "exports": {
+        ".": "./src/index.js",
+        "./cordis.patch.yml": "./cordis.patch.yml",
+        "./locale/*.json": "./locale/*.json",
+        "./package.json": "./package.json"
+    },
+    "files": ["cordis.patch.yml", "icon.svg", "locale/*.json", "skills", "src", "CHANGELOG.md"],
+    "dsh": { "bundle": { "patch": "./cordis.patch.yml" } },
+    "engines": { "dsh": ">=0.4.0-rc.1" },
+    "publishConfig": { "access": "public" },
+    "dependencies": { "@deepseek-ai/schemastery": "^3.21.0" }
+}
