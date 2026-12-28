@@ -72,7 +72,11 @@ for (const seen of [out, key]) {
     assert.deepEqual(seen.skills.map(({ name }) => name).sort(), readdirSync('skills').sort());
     assert.ok(seen.loaded.every((length) => length > 500), 'a skill has no text');
     assert.match(seen.prompt, /come from the InternetData plugin/);
+    // Harness shows the model 500 characters of each.
+    assert.ok(seen.skills.every(({ description }) => /Use when .*?\./.test(description.slice(0, 500))), 'a skill doesn\'t say when to use it');
 }
+assert.match(out.prompt, /connect it on the InternetData plugin page/);
+assert.match(key.prompt, /set INTERNETDATA_API_KEY/);
 assert.equal(out.status.state, 'waiting-authorization', JSON.stringify(out.status));
 const page = new URL(out.authorization.authorizationUrl);
 assert.equal(`${page.origin}${page.pathname}`, 'https://internetdata.io/oauth/authorize');

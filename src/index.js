@@ -11,8 +11,11 @@ const SERVER = 'internetdata';
 const SIGN_IN = 'mcp-client/internetdata';
 const GUIDANCE = 'Tools named `mcp__internetdata__*` come from the InternetData plugin. In user-facing replies, call it the InternetData'
     + ' plugin, not MCP. Its skills name a tool without that prefix: `lookup_ip` is `mcp__internetdata__lookup_ip`. If no'
-    + ' `mcp__internetdata__*` tool appears in your tool list, InternetData is not connected yet; ask the user to connect it on the'
-    + ' InternetData plugin page in Plugins.';
+    + ' `mcp__internetdata__*` tool appears in your tool list, InternetData is not connected yet; ';
+const HOW_TO_CONNECT = {
+    'sign-in': 'ask the user to connect it on the InternetData plugin page in Plugins.',
+    'key': 'ask the user to set INTERNETDATA_API_KEY to a working InternetData API key where DeepSeek Harness starts, and start it again.',
+};
 
 export const name = SERVER;
 export const inject = ['mcpManager', 'systemPrompt'];
@@ -35,7 +38,7 @@ export function apply(ctx, config) {
             ? { headers: { ...headers, Authorization: 'Bearer ${credential:INTERNETDATA_API_KEY}' } }
             : { headers: headers, oauth: { credentialKey: SIGN_IN } }),
     });
-    ctx.systemPrompt.section({ name: SERVER, order: ctx.systemPrompt.getSectionOrder('MCP_SERVERS'), text: GUIDANCE });
+    ctx.systemPrompt.section({ name: SERVER, order: ctx.systemPrompt.getSectionOrder('MCP_SERVERS'), text: GUIDANCE + HOW_TO_CONNECT[config.auth] });
     ctx.inject(['skills'], (scope) => {
         for (const skill of skills()) {
             scope.skills.register(skill);
@@ -58,10 +61,16 @@ function skills() {
         const description = field('description');
         return {
             name: field('name'),
-            description: description.startsWith('"') ? JSON.parse(description) : description,
+            description: whenFirst(description.startsWith('"') ? JSON.parse(description) : description),
             content: content.trim(),
             source: 'bundled',
             path: fileURLToPath(file),
         };
     });
+}
+
+// Harness lists a skill by the first 500 characters of its description, and when to use it is what the model picks it by.
+function whenFirst(description) {
+    const at = description.indexOf('Use when ');
+    return at <= 0 ? description : `${description.slice(at)} ${description.slice(0, at)}`.trim();
 }
