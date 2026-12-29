@@ -31,7 +31,7 @@ The sign-in ends in a browser on the machine Harness runs on. If yours runs some
 
 ## What's in it
 
-- The InternetData MCP server at `https://mcp.internetdata.io/mcp`, with nine read-only tools: `lookup_ip`, `lookup_ips`, `lookup_asn`, `lookup_domain` and `my_entitlement` for lookups, and `list_databases`, `database_metadata`, `database_checksum` and `list_downloads` for the databases.
+- The InternetData MCP server at `https://mcp.internetdata.io/mcp`, with fourteen tools that only read: `lookup_ip`, `lookup_ips`, `lookup_asn`, `lookup_asns`, `lookup_domain`, `lookup_domains`, `lookup_provider`, `check_file`, `list_rows` and `my_entitlement` for lookups, and `list_databases`, `database_metadata`, `database_checksum` and `list_downloads` for the databases.
 - Five skills that say how to use them well:
   - `internetdata-check-ips` looks up one address or a list.
   - `internetdata-review-traffic` screens an export or a log for anonymized traffic, keeping each answer next to its record.
@@ -56,7 +56,11 @@ The sign-in ends in a browser on the machine Harness runs on. If yours runs some
 
 ## What it sends
 
-Harness sends the addresses, domains, AS numbers and database IDs you ask about, and the user agent beside an address in what you share, to `https://mcp.internetdata.io/mcp`, which calls the InternetData API with your key and returns the answer. Each request is logged against that key as any API call is. Our privacy policy is at [internetdata.io/privacy](https://internetdata.io/privacy?utm_source=readme&utm_medium=referral&utm_campaign=dsh-plugin), and questions go to support@internetdata.io.
+Harness sends the addresses, domains, AS numbers and database IDs you ask about, the names of VPN services, and the user agent beside an address in what you share, to `https://mcp.internetdata.io/mcp`, which calls the InternetData API with your key and returns the answer.
+
+If you have it check a file, the whole file goes there, with whatever else is in it. We delete the file once it's read, and the checked copy within two days.
+
+Each request is logged against that key as any API call is. Our privacy policy is at [internetdata.io/privacy](https://internetdata.io/privacy?utm_source=readme&utm_medium=referral&utm_campaign=dsh-plugin), and questions go to support@internetdata.io.
 
 DeepSeek calls Harness a developer preview and warns that it still changes. This plugin is tested on 0.4.0-rc.1. If a newer Harness breaks it, please [open an issue](https://github.com/internetdata/dsh-plugin/issues).
 

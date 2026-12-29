@@ -18,7 +18,7 @@ AS_OF="2026-12-27T12:00:00Z"
 # Harness runs it to install a plugin.
 PNPM="12.12.1"
 NODE_IMAGE="${NODE_IMAGE:-node:24.22.3-bookworm}"
-TOOLS="lookup_ip lookup_ips lookup_asn lookup_domain my_entitlement list_databases database_metadata database_checksum list_downloads"
+TOOLS="lookup_ip lookup_ips lookup_asn lookup_asns lookup_domain lookup_domains my_entitlement list_databases database_metadata database_checksum list_downloads check_file list_rows lookup_provider"
 
 cd "$(dirname "$0")/.."
 work="$(mktemp -d /tmp/dsh-e2e.XXXXXX)"
