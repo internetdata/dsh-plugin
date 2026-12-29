@@ -2,6 +2,12 @@
 
 What each release changed for you, newest first. Each line is a commit's summary, linked to its full description and diff.
 
+## 1.1.2 - 2026-12-29
+
+### Fixes
+
+- Skills: ask before more than 50 lookups go past the quota, domains and ASNs too, and tell a bot that only claims its name ([`070c6fd`](https://github.com/internetdata/dsh-plugin/commit/070c6fd510780443bb0c32bb54e7d376e6e822b6))
+
 ## 1.1.1 - 2026-12-29
 
 ### Fixes
