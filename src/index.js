@@ -14,7 +14,8 @@ const GUIDANCE = 'Tools named `mcp__internetdata__*` come from the InternetData 
     + ' `mcp__internetdata__*` tool appears in your tool list, InternetData is not connected yet; ';
 const HOW_TO_CONNECT = {
     'sign-in': 'ask the user to connect it on the InternetData plugin page in Plugins.',
-    'key': 'ask the user to set INTERNETDATA_API_KEY to a working InternetData API key where DeepSeek Harness starts, and start it again.',
+    'key': 'ask the user to set INTERNETDATA_API_KEY to a working InternetData API key where DeepSeek Harness starts, and start it again.'
+        + ' If a tool answers `unauthorized`, that key is wrong or revoked: ask for the same, since there is no sign-in here to repeat.',
 };
 
 export const name = SERVER;

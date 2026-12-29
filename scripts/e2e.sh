@@ -77,6 +77,7 @@ for (const seen of [out, key]) {
 }
 assert.match(out.prompt, /connect it on the InternetData plugin page/);
 assert.match(key.prompt, /set INTERNETDATA_API_KEY/);
+assert.match(key.prompt, /unauthorized.*wrong or revoked/);
 assert.equal(out.status.state, 'waiting-authorization', JSON.stringify(out.status));
 const page = new URL(out.authorization.authorizationUrl);
 assert.equal(`${page.origin}${page.pathname}`, 'https://internetdata.io/oauth/authorize');
