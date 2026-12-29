@@ -2,6 +2,12 @@
 
 What each release changed for you, newest first. Each line is a commit's summary, linked to its full description and diff.
 
+## 1.1.1 - 2026-12-29
+
+### Fixes
+
+- Skills: ask before a long list goes past the quota, since that can be billed ([`4c72eb6`](https://github.com/internetdata/dsh-plugin/commit/4c72eb6bf3f00c4cf11b048813a44881ae8f1dff))
+
 ## 1.1.0 - 2026-12-29
 
 ### Features
