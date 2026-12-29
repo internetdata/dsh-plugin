@@ -2,6 +2,12 @@
 
 What each release changed for you, newest first. Each line is a commit's summary, linked to its full description and diff.
 
+## 1.1.0 - 2026-12-29
+
+### Features
+
+- Skills: read a list answered short, look up several domains or ASNs at once, and hand a file over whole ([`d2e22fc`](https://github.com/internetdata/dsh-plugin/commit/d2e22fcb286968d8f5a8a1503ffa144c21bf25f7))
+
 ## 1.0.1 - 2026-12-29
 
 ### Fixes
