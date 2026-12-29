@@ -2,6 +2,12 @@
 
 What each release changed for you, newest first. Each line is a commit's summary, linked to its full description and diff.
 
+## 1.1.4 - 2026-12-29
+
+### Fixes
+
+- Ask for a working key when yours is refused and `auth` is `key`. Harness told you to sign in again, and that mode has no sign-in ([`b728872`](https://github.com/internetdata/dsh-plugin/commit/b7288722ba83d8f08c0726a6698e8bfebfa662a2))
+
 ## 1.1.3 - 2026-12-29
 
 ### Fixes
