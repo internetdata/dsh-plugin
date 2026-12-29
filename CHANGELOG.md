@@ -2,6 +2,13 @@
 
 What each release changed for you, newest first. Each line is a commit's summary, linked to its full description and diff.
 
+## 1.1.3 - 2026-12-29
+
+### Fixes
+
+- Skills: count an address under every kind it is, not its first alone ([`19a0dac`](https://github.com/internetdata/dsh-plugin/commit/19a0dac6632f9713d00f37de5ee4df65e6459af8))
+- Skills: say before a file goes that a free key has only 10 of its addresses checked ([`19a0dac`](https://github.com/internetdata/dsh-plugin/commit/19a0dac6632f9713d00f37de5ee4df65e6459af8))
+
 ## 1.1.2 - 2026-12-29
 
 ### Fixes
