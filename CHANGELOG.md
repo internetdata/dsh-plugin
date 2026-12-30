@@ -2,6 +2,14 @@
 
 What each release changed for you, newest first. Each line is a commit's summary, linked to its full description and diff.
 
+## 1.1.5 - 2026-12-30
+
+### Fixes
+
+- Skills: say how many addresses of a hosting or proxy count are privacy relays, whose people only have a privacy setting on ([`c5d7351`](https://github.com/internetdata/dsh-plugin/commit/c5d7351f9595ee10d2d500dacdf38206bea674bb))
+- Skills: say that lookups past the quota are billed without end where your organization has no hard limit ([`c5d7351`](https://github.com/internetdata/dsh-plugin/commit/c5d7351f9595ee10d2d500dacdf38206bea674bb))
+- `database-files`: say how to have each new build of a database sent to your own storage or a webhook ([`c5d7351`](https://github.com/internetdata/dsh-plugin/commit/c5d7351f9595ee10d2d500dacdf38206bea674bb))
+
 ## 1.1.4 - 2026-12-29
 
 ### Fixes
