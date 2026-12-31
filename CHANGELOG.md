@@ -2,6 +2,14 @@
 
 What each release changed for you, newest first. Each line is a commit's summary, linked to its full description and diff.
 
+## 1.1.7 - 2026-12-31
+
+### Fixes
+
+- Skills: call a count of privacy relays partial only where flagged addresses were left out of the answer ([`1b5f3d1`](https://github.com/internetdata/dsh-plugin/commit/1b5f3d1dcb9288e708a230b9abf1ecac1c6c7496))
+- Skills: count relays from the rows of the first call, since asking again can count against your quota again ([`1b5f3d1`](https://github.com/internetdata/dsh-plugin/commit/1b5f3d1dcb9288e708a230b9abf1ecac1c6c7496))
+- Skills: say where to read whether a DNS server looks names up for anybody ([`1b5f3d1`](https://github.com/internetdata/dsh-plugin/commit/1b5f3d1dcb9288e708a230b9abf1ecac1c6c7496))
+
 ## 1.1.6 - 2026-12-31
 
 ### Fixes
