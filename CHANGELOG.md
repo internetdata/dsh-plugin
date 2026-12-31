@@ -2,6 +2,15 @@
 
 What each release changed for you, newest first. Each line is a commit's summary, linked to its full description and diff.
 
+## 1.1.6 - 2026-12-31
+
+### Fixes
+
+- `internetdata-database-files`: say what the Open databases' license asks, which is only of people who share the data itself or publish a changed copy of it ([`279817f`](https://github.com/internetdata/dsh-plugin/commit/279817f92504b6a04b9b92dc59b8c3d0beeaed2a))
+- Skills: call a server that answers DNS a DNS server, and an open one only where it looks names up for anybody ([`279817f`](https://github.com/internetdata/dsh-plugin/commit/279817f92504b6a04b9b92dc59b8c3d0beeaed2a))
+- Skills: say that a privacy relay can be a company's web gateway, and that a count of relays is partial where the list was cut short ([`279817f`](https://github.com/internetdata/dsh-plugin/commit/279817f92504b6a04b9b92dc59b8c3d0beeaed2a))
+- Skills: ask for every row on the first call, since asking again can count against your quota again ([`279817f`](https://github.com/internetdata/dsh-plugin/commit/279817f92504b6a04b9b92dc59b8c3d0beeaed2a))
+
 ## 1.1.5 - 2026-12-30
 
 ### Fixes
