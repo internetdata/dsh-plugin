@@ -2,6 +2,12 @@
 
 What each release changed for you, newest first. Each line is a commit's summary, linked to its full description and diff.
 
+## 1.1.8 - 2027-01-02
+
+### Fixes
+
+- `internetdata-database-files`: say that whatever you publish that builds on an Open database's data, such as your own database with it merged in, keeps its license and says what you changed ([`8339b8a`](https://github.com/internetdata/dsh-plugin/commit/8339b8a64c60e4f5f92df8752dfc6cae35c54216))
+
 ## 1.1.7 - 2026-12-31
 
 ### Fixes
